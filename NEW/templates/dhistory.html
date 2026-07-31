@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Employee Leave History</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <style>
+        body{
+            background-color:#F4F9FF;
+        }
+
+        .history-container{
+            max-width:1000px;
+            margin:auto;
+            background:#fff;
+            padding:30px;
+            border-radius:12px;
+            box-shadow:0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1,h3{
+            color:#1E3A8A;
+        }
+
+        .summary-card{
+            border-radius:10px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container my-5">
+
+    <div class="text-center mb-4">
+        <h1>Employee Leave History</h1>
+        <hr class="w-50 mx-auto" style="border-color:#2563EB;border-width:2px;">
+    </div>
+
+    <div class="history-container">
+
+        
+
+        <h3 class="mb-3">Leave History</h3>
+
+        <table class="table table-bordered table-hover text-center align-middle">
+
+            <thead class="table-primary">
+
+                <tr>
+                    <th>Application ID</th>
+                    <th>Applied Date</th>
+                    <th>Leave Type</th>
+                    <th>From Date</th>
+                    <th>To Date</th>
+                    <th>Total Days</th>
+                    <th>Status</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                <tr>
+                    <td>APP001</td>
+                    <td>30-07-2026</td>
+                    <td>Sick Leave</td>
+                    <td>31-07-2026</td>
+                    <td>02-08-2026</td>
+                    <td>3</td>
+                    <td><span class="badge bg-warning text-dark">Pending</span></td>
+                </tr>
+
+                <tr>
+                    <td>APP002</td>
+                    <td>20-07-2026</td>
+                    <td>Casual Leave</td>
+                    <td>21-07-2026</td>
+                    <td>21-07-2026</td>
+                    <td>1</td>
+                    <td><span class="badge bg-success">Approved</span></td>
+                </tr>
+
+                <tr>
+                    <td>APP003</td>
+                    <td>10-07-2026</td>
+                    <td>Earned Leave</td>
+                    <td>12-07-2026</td>
+                    <td>13-07-2026</td>
+                    <td>2</td>
+                    <td><span class="badge bg-danger">Rejected</span></td>
+                </tr>
+
+                <tr>
+                    <td>APP004</td>
+                    <td>01-07-2026</td>
+                    <td>Emergency Leave</td>
+                    <td>02-07-2026</td>
+                    <td>02-07-2026</td>
+                    <td>1</td>
+                    <td><span class="badge bg-success">Approved</span></td>
+                </tr>
+
+            </tbody>
+
+        </table>
+
+        <div class="card summary-card mt-4 border-primary">
+
+            <div class="card-header bg-primary text-white">
+                <h5 class="mb-0">Leave Summary</h5>
+            </div>
+
+            <div class="card-body">
+
+                <div class="row text-center">
+
+                    <div class="col-md-3">
+                        <h4 class="text-primary">20</h4>
+                        <p>Total Annual Leaves</p>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h4 class="text-success">12</h4>
+                        <p>Leaves Used</p>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h4 class="text-warning">8</h4>
+                        <p>Leaves Available</p>
+                    </div>
+
+                    <div class="col-md-3">
+                        <h4 class="text-info">1</h4>
+                        <p>Pending Requests</p>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="text-center mt-4">
+
+            <button class="btn btn-primary me-2">
+                Apply New Leave
+            </button>
+
+            <button class="btn btn-success me-2">
+                Download Report
+            </button>
+
+            <button class="btn btn-outline-secondary">
+                Back to Dashboard
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>
+
